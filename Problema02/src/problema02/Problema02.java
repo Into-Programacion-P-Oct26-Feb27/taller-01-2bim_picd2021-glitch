@@ -16,11 +16,11 @@ public class Problema02 {
     public static void main(String[] args) {
         // TODO code application logic here
         
-        int c;
-        int f=20;
+        double c;
+        double f=20;
         
         for(int i=0; i<=20; i++){
-            c=
+            c =5*(f-32)/9;
             System.out.printf("Operacion(%d) Fahrenheit: %.2f ===> Celcius: %.2f\n", i,f,c);
         f=f+4;
             
