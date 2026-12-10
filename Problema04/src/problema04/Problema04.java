@@ -42,7 +42,7 @@ public class Problema04 {
         System.out.println("Ingrese su saldo inicial");
         saldo = entrada.nextDouble();
         cadena = String.format("%s\nSaldo inicial: %.2f\n", cadena, saldo);
-        cadena = String.format("%s\nResumen de operaciones:\n");
+        cadena = String.format("%s\nResumen de operaciones:\n",cadena);
 
         do {
             System.out.println("OPERACIONES BANCARIAS\n"
@@ -57,7 +57,7 @@ public class Problema04 {
             int opcion = entrada.nextInt();
             switch (opcion) {
                 case 1:
-                    System.out.printf("Su saldo es: %.2f", saldo);
+                    System.out.printf("Su saldo es: %.2f\n", saldo);
                     contadorS= contadorS+1;
 
                     break;
@@ -67,6 +67,7 @@ public class Problema04 {
                     if(auxiliar >0){
                         saldo = saldo+auxiliar;
                         contadorD= contadorD+1;
+                        tD= tD+auxiliar;
                     }else {
                         System.out.println("No se puede depositar "
                                 + "valores menores a 0");
@@ -78,7 +79,8 @@ public class Problema04 {
                     auxiliar = entrada.nextDouble();
                     if (auxiliar<saldo){
                         saldo = saldo-auxiliar;
-                        contadorD=contadorD+1;
+                        tR=tR+auxiliar;
+                        contadorR=contadorR+1;
                     }else {
                         System.out.println("No se puede retirar un valor"
                                 + " mayor al saldo");
@@ -99,7 +101,7 @@ public class Problema04 {
             "Número de retiros: %d\n" +
             "Total depositado: $%.2f\n" +
             "Total retirado: $%.2f\n" +
-            "Saldo final: $%.2f",cadena,contadorS,contadorD,contadorR,tD,tR);
+            "Saldo final: $%.2f",cadena,contadorS,contadorD,contadorR,tD,tR,saldo);
 
     }
 
