@@ -141,3 +141,5 @@ Saldo final: $190.00
 ```
 
 El reporte deberá construirse utilizando una cadena de acumulación y presentarse al finalizar el proceso.
+
+## Integrante: Pablo Córdova
